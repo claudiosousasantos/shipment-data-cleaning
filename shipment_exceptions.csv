@@ -1,0 +1,5 @@
+shipment_id,origin,dest,promised,international,carrier,current_status,last_event,location,picked_up,delivered_at,hours_since_event,customs_status,hold_reason,declared_value,duty_amount,submitted_at,released_at,_merge,hours_in_customs,stalled,customs_hold,no_declaration,orphan_declaration,late
+AX101,CN,US,2024-01-14 23:59:00+00:00,True,AlphaExpress,CUSTOMS_HOLD,2024-01-12 09:00:00+00:00,"Los Angeles, US",2024-01-10 10:00:00+00:00,,75.0,HOLD,Missing commercial invoice,3400.0,,2024-01-12 08:00:00+00:00,,both,76.0,True,True,False,False,True
+AX102,CN,US,2024-01-18 23:59:00+00:00,True,AlphaExpress,IN_TRANSIT,2024-01-13 22:00:00+00:00,"Shanghai, CN",2024-01-13 10:00:00+00:00,,38.0,,,,,,,left_only,,False,False,True,False,False
+BX201,DE,BR,2024-01-12 23:59:00+00:00,True,BetaFreight,IN_CUSTOMS,2024-01-09 15:00:00+00:00,"Santos, BR",2024-01-06 09:00:00+00:00,,141.0,HOLD,Valuation query,5200.0,,2024-01-09 16:00:00+00:00,,both,140.0,True,True,False,False,True
+ZZ999,,,,,,,,,,,,CLEARED,,100.0,5.0,2024-01-10 09:00:00+00:00,2024-01-10 12:00:00+00:00,right_only,3.0,False,False,False,True,False
